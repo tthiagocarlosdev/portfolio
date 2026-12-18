@@ -1,0 +1,17 @@
+# Dependências
+node_modules
+
+# Arquivos de build (gerados automaticamente)
+dist
+dist-ssr
+
+# Logs e variáveis de ambiente locais
+*.local
+.env
+.env.*
+
+# Arquivos de editores e sistema operacional
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
